@@ -20,7 +20,7 @@ const teamMembers = [
     role: "UI/UX Designer",
     bio: "Transforma ideias complexas em interfaces simples e hipnotizantes. Obcecado por tipografia e microinterações.",
     image: "/emanuelimg1.jpg",
-    profileUrl: "https://github.com/kaue081", 
+    profileUrl: "https://github.com/emanueldasilvacorreia1413-debug", 
     email: "lucas@exemplo.com",
     intagramParticipante:"https://www.instagram.com/emanueldasilva97/"
   }
